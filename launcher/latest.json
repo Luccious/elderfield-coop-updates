@@ -1,8 +1,8 @@
 {
  "format": 1,
  "kind": "launcher",
- "build": "b4239f9b3a",
- "stamp": "2026-11-29T08:54:44Z",
+ "build": "bbfa93cff9",
+ "stamp": "2026-11-29T18:40:43Z",
  "date": "2026-11-29",
  "files": [
   {
@@ -17,18 +17,18 @@
   },
   {
    "path": "ElderfieldCoop-files/elderfieldcoop.js",
-   "sha256": "ece56215d0e2d24635b22d62b81d694d9557adc5c2704c881f15df3f182a90fc",
-   "size": 932668
+   "sha256": "c09a8016a87ca8a34620b5dcbb162bda06f9a0de115583a7f1d6af10af79e58f",
+   "size": 950859
   },
   {
    "path": "ElderfieldCoop-files/launcher.json",
-   "sha256": "237f5ec9f0f2250be5816baf7b3badfdc1850b267d8fecaa6dcfed8f710f22fd",
+   "sha256": "67438f36954e2d829b23c2ba0f2824c198bfb0b7aca6577860f07483592ad139",
    "size": 53
   },
   {
    "path": "ElderfieldCoop-files/releases.json",
-   "sha256": "ad86ec60d551380792235b744a09828a64469678c0159182db1f46c59d4500a8",
-   "size": 112
+   "sha256": "c57c0272d17a6b154f341a268e524263beb4be875df15c5428ccb24329534592",
+   "size": 125
   },
   {
    "path": "ElderfieldCoop-files/ws/browser.js",
@@ -137,7 +137,7 @@
   },
   {
    "path": "mod.json",
-   "sha256": "0c0dc7768d2c5fa6bf629e3d9bc10aacb8134b45fb9cdc4b5b2f0c4c1441ca11",
+   "sha256": "60fc2da43f838467f18c908cf9a6288e5ee7f58355d7dcdc1c5ae7596c9a03e7",
    "size": 453
   }
  ]

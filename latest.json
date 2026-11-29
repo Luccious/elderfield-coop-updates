@@ -1,16 +1,17 @@
 {
  "format": 1,
- "build": "ece56215d0",
+ "build": "c09a8016a8",
  "testedOn": "68034120",
  "date": "2026-11-29",
- "notes": "Battles together no longer freeze; farm creatures start one fight together; one-time forge recipes per player; egg hunt winnable; Tax Man boon without the curse",
+ "notes": "Walk into the co-op rooms' doors to use them. Blessings and curses (Tax Man, Big Cat) reach everyone playing. A story boss you missed is still yours: everyone playing is summoned to fight it together, and every story boss is scaled by the players in the fight. Forge upgrades leave every forge at once.",
  "previous": [
   "53952f5463",
   "b79b639390",
   "bce654fea0",
   "8ced3ffdf3",
   "df0345b5dc",
-  "95b55118ff"
+  "95b55118ff",
+  "ece56215d0"
  ],
  "files": [
   {
@@ -110,8 +111,8 @@
   },
   {
    "path": "js/plugins/elderfieldcoop.js",
-   "sha256": "ece56215d0e2d24635b22d62b81d694d9557adc5c2704c881f15df3f182a90fc",
-   "size": 932668
+   "sha256": "c09a8016a87ca8a34620b5dcbb162bda06f9a0de115583a7f1d6af10af79e58f",
+   "size": 950859
   }
  ]
 }
