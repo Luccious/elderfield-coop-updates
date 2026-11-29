@@ -1,15 +1,16 @@
 {
  "format": 1,
- "build": "95b55118ff",
+ "build": "ece56215d0",
  "testedOn": "68034120",
- "date": "2026-11-08",
- "notes": "Trading between players: click another player, press F10 beside them, or pick them in the F9 panel; both offer items, weapons or armor, then Ready. Give a gift without asking anything back.",
+ "date": "2026-11-29",
+ "notes": "Battles together no longer freeze; farm creatures start one fight together; one-time forge recipes per player; egg hunt winnable; Tax Man boon without the curse",
  "previous": [
   "53952f5463",
   "b79b639390",
   "bce654fea0",
   "8ced3ffdf3",
-  "df0345b5dc"
+  "df0345b5dc",
+  "95b55118ff"
  ],
  "files": [
   {
@@ -109,8 +110,8 @@
   },
   {
    "path": "js/plugins/elderfieldcoop.js",
-   "sha256": "95b55118ff06514fc925ad07b611a94f635efc7089a6a0f4780f5280a1afabaf",
-   "size": 913495
+   "sha256": "ece56215d0e2d24635b22d62b81d694d9557adc5c2704c881f15df3f182a90fc",
+   "size": 932668
   }
  ]
 }
